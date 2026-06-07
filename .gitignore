@@ -1,0 +1,5 @@
+echo vendor/ > .gitignore
+echo .env >> .gitignore
+echo writable/logs/ >> .gitignore
+echo writable/cache/ >> .gitignore
+echo writable/session/ >> .gitignore
